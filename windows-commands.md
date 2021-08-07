@@ -1,5 +1,5 @@
 # Windows Commands
 
-[Go Home](Home.md)
+[Go Home](Home)
 
 

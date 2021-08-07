@@ -2,22 +2,29 @@
 
 Network discovery, enumeration, information gathering.
 
-[Go Home](Home.md)
+[Go Home](Home)
 
-## Ports
+- Ports
+  - nmap
+  - zenmap
+- FTP Server
+- Samba
+- Web Server
+
+## Network Ports
 
 ### nmap
 
 ### zenmap
 
-## FTP server
+## FTP Server
 
 ### enum4linux
 
-## Samba
+## Samba Server
 
 
-## Web server
+## Web Server
 
 * gobuster
 * dirb

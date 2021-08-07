@@ -1,4 +1,4 @@
-# Infomation Gathering
+# Information Gathering
 
-[Go Home](Home.md)
+[Go Home](Home)
 

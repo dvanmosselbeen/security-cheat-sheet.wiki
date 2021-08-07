@@ -1,6 +1,6 @@
 # Linux Commands
 
-[Go Home](Home.md)
+[Go Home](Home)
 
 ## Table of Contents
 

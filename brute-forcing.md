@@ -1,6 +1,6 @@
 # Brute-Forcing
 
-[Go Home](Home.md)
+[Go Home](Home)
 
 ## Online Brute-Forcing
 

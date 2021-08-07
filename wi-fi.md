@@ -1,6 +1,6 @@
 # Wi-Fi
 
-[Go Home](Home.md)
+[Go Home](Home)
 
 ## WEP
 
