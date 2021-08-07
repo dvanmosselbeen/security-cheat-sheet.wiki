@@ -1,1 +1,1 @@
-[Go Home](Home)
+[Go Home Of Cheat Sheet WikeyPayDia](Home)

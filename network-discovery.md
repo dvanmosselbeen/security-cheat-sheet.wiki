@@ -15,7 +15,11 @@ Network discovery, enumeration, information gathering.
 
 ### nmap
 
+Scanning for open ports depend on how of how well protected the target system is. And about how noisy you want to be.
+
 ### zenmap
+
+The Great Unexpected Idea, aka the GUI for nmap.
 
 ## FTP Server
 
