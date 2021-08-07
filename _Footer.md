@@ -1,1 +1,1 @@
-[Go Home Of Cheat Sheet WikeyPayDia](Home)
+All Rights Reserved © Except for the Machineries.
