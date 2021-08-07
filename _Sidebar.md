@@ -29,3 +29,6 @@
 - [Reverse Shell](reverse-shell)
 - [Tools List](tools-list) 
 - [Word Lists](word-lists)
+  - [Word list files](word-lists#apps-which-contains-word-lists)
+  - [Create Word lists](word-lists#tools-to-make-word-lists)
+  - [Other Tools](word-listsd#other-tools)
