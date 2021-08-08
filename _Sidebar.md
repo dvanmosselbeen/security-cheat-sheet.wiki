@@ -7,7 +7,7 @@
     - [Enumerating an Samba](network-discovery#Enumerating-an-samba-server)
     - [Enumerating a Web server](network-discovery#Enumerating-a-web-server)
 - [Exploiting](exploiting)
-  - [Metasploit](exploiting#metasploit)
+  - [Metasploit](metasploit.md)
   - [Brute-Force](brute-forcing)
     - [Online Brute-Force](brute-forcing#online-brute-forcing)
       - [FTP](brute-forcing#ftp)

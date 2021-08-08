@@ -1,1 +1,1 @@
-Peace & Love You © All Rights Reserved on that 
+Peace & Love © All Rights Reserved on that 
