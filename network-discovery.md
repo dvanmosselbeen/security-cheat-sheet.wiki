@@ -1,14 +1,14 @@
 # Network Discovery
 
-Network discovery, enumeration, information gathering or whatever are terms to says that you need to get to know what hosts are available on your network and what ports they have open.
+Network discovery, enumeration, information gathering or whatever terms used to say that you need to get to know what hosts are available on your network and what ports they have open.
 
-Information gathering is the most important process before hacking. By knowing, you will have options on how to proceed the further attacks.
+Information gathering is the most important process before hacking. By knowing, you will have different options on how to proceed the further actions.
 
 ## Network Ports
 
 ### nmap
 
-Scanning for open ports depend on how of how well protected the target system is. And about how noisy you can or want to be. It is also wise to save the scan result. And when saving the scan results, better to save in the 3 different formats (`.xml`, `.gnmap`, `.nmap`) with the option `-oA <filename>` (xml, grepable and normal). So that we can import the scan result in other frameworks such as Metasploit.
+Scanning for open ports depend on how of how well protected the target system is. And about how noisy you can or want to be. It is also wise to save the scan result. And when saving the scan results, better to save it in the 3 different formats (`.xml`, `.gnmap`, `.nmap`) with the option `-oA <filename>` (xml, grepable and normal). So that we can import the scan result in other frameworks such as `Metasploit` for example.
 
 ```commandline
 sudo nmap -vv -p- -A -oA /tmp/nmap_scan <IP>
@@ -20,7 +20,7 @@ The Great Unexpected Idea, aka GUI for `nmap`. Ideal to use after a few beers. N
 
 ### Metasploit
 
-Metasploit can also do port scanning. Or even use the XML port scan result of `nmap`.
+Metasploit can also do port scanning. Or even use the XML port scan result of `nmap`:
 
 See also: https://xapax.github.io/security/#recon/port_scanning/#metasploit
 
@@ -73,6 +73,7 @@ See `netdiscover --help` for more information.
 
 ## Scanning an FTP Server
 
+...
 
 ## Scanning an Samba Server
 

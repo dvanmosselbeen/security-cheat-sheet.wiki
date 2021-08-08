@@ -75,5 +75,4 @@
   - [Web Server](securing-hardening#web-server)
   - [SSH Server](securing-hardening#ssh-server)
   - [FTP Server](securing-hardening#ftp-server)
-- [Resources](resources) 
-- 
+- [Resources](resources)
