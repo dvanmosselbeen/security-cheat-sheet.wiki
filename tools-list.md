@@ -1,5 +1,13 @@
 # Tools List
 
+## Table of Contents
+
+- [Brute-Forcing](tools-list#brute-forcing)
+- [Enumerating](tools-list#enumerating)
+  - [Network Hosts enumerating](tools-list#network-hosts-enumerating)
+  - [Web server enumerating](tools-list#web-server-enumerating)
+  - [SMB enumerating](tools-list#smb-enumerating)
+- [Vulnerability Scanners](tools-list#vulnerability-scanners)
 
 ## Brute-Forcing
 

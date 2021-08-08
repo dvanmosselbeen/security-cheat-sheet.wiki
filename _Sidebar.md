@@ -58,7 +58,7 @@
   - Escalating
   - [Maintaining Control](post-exploit-windows#maintaining-control)
     - [Reverse Shell](post-exploit-windows#reverse-shell)
-- Other Things Not Yet In Place
+- [Not Sorted Yet](not-sorted-yet)
   - [Social Engineering](social-engineering)
     - [Getting to know](social-engineering#getting-to-know) 
     - [Phishing](social-engineering#phishing)
@@ -71,13 +71,13 @@
     - [Other Tools](word-listsd#other-tools)
   - Bluetooth Hacking
   - RFID (NFC)
-  - [Tools List](tools-list) 
-    - Brute-Forcing
-    - Enumerating
-      - Network Hosts enumerating
-      - Web server enumerating
-      - SMB enumerating
-    - Vulnerability Scanners
+- [Tools List](tools-list) 
+  - [Brute-Forcing](tools-list#brute-forcing)
+  - [Enumerating](tools-list#enumerating)
+    - [Network Hosts enumerating](tools-list#network-hosts-enumerating)
+    - [Web server enumerating](tools-list#web-server-enumerating)
+    - [SMB enumerating](tools-list#smb-enumerating)
+  - [Vulnerability Scanners](tools-list#vulnerability-scanners)
 - [Securing - Hardening](securing-hardening)
   - [Awareness](securing-hardening#awareness) 
   - [Network](securing-hardening#network) 

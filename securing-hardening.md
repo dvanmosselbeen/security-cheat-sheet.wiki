@@ -2,6 +2,16 @@
 
 Securing and hardening your systems is the most important thing there is. This is not only about a computer, but every electronic device such as a desktop computers, a laptop computers, tablets, smartphones, printers, but also all you smart devices. By smart devices, we are talking about your smartwatch, your smart lights, your Google Nest and all these modern technologies that are "connected" to your life.
 
+## Table of Contents
+
+- [Awareness](securing-hardening#awareness) 
+- [Network](securing-hardening#network) 
+- [Web Server](securing-hardening#web-server)
+- [SSH Server](securing-hardening#ssh-server)
+- [FTP Server](securing-hardening#ftp-server)
+- Hardening Tools and Tips
+- GPG Keys
+
 ## Awareness
 
 The awareness is probably the most important of all in keeping your system secure. By training yourself, you employees, your family, will already have a serious impact of "security" holes.
