@@ -13,6 +13,7 @@
       - [FTP](brute-forcing#ftp)
       - [SMB](brute-forcing#smb)
       - [SSH](brute-forcing#ssh)
+      - [Web App Login Form](brute-forcing#web-app-login-form)
     - [Offline Brute-Force](brute-forcing#offline-brute-forcing)
       - [Hashes](brute-forcing#hashes)
       - [Linux Passwords](brute-forcing#linux-passwords)
@@ -64,15 +65,25 @@
   - [Data Obfuscation](data-obfuscation)
   - [Reverse Shell](reverse-shell)
   - [Web Reverse Shell](web-reverse-shell)
-  - [Tools List](tools-list) 
   - [Word Lists](word-lists)
     - [Word list files](word-lists#apps-which-contains-word-lists)
     - [Create Word lists](word-lists#tools-to-make-word-lists)
     - [Other Tools](word-listsd#other-tools)
+  - Bluetooth Hacking
+  - RFID (NFC)
+  - [Tools List](tools-list) 
+    - Brute-Forcing
+    - Enumerating
+      - Network Hosts enumerating
+      - Web server enumerating
+      - SMB enumerating
+    - Vulnerability Scanners
 - [Securing - Hardening](securing-hardening)
   - [Awareness](securing-hardening#awareness) 
   - [Network](securing-hardening#network) 
   - [Web Server](securing-hardening#web-server)
   - [SSH Server](securing-hardening#ssh-server)
   - [FTP Server](securing-hardening#ftp-server)
+  - Hardening Tools and Tips
+  - GPG Keys
 - [Resources](resources)

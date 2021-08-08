@@ -20,7 +20,7 @@ The Great Unexpected Idea, aka GUI for `nmap`. Ideal to use after a few beers. N
 
 ### Metasploit
 
-Metasploit can also do port scanning. Or even use the XML port scan result of `nmap`:
+Metasploit can also do port scanning. Or even use (import) the XML port scan result of `nmap`:
 
 See also: https://xapax.github.io/security/#recon/port_scanning/#metasploit
 
@@ -40,6 +40,7 @@ use auxiliary/scanner/portscan/tcp
 ```
 
 Once the module loaded, use `info` to see what variable you need to set up before launching the scan.
+
 ```
 set INTERFACE eth0
 set RHOSTS 192.168.0.0/24
@@ -63,7 +64,7 @@ db_import /tmp/nmap_scan.xml
 
 ### netdiscover
 
-Not the best tool at all for network discovery. But the scan result is pretty fast. So here's a quick cheat sheet for it:
+Not the best tool at all for network discovery. However, it uses the ARP protocol, so can be useful in some circumstances. The scan result is pretty fast. So here's a quick cheat sheet for it:
 
     netdiscover -i eth 0 -r 192.168.0.0/24
 
@@ -82,6 +83,21 @@ enum4linux -U -o <IP>
 ```
 
 ## Scanning a Web Server
+
+This consist of enumerating directories and files with a wordlist. To find out if some directories or files are present on a web server. [See also the list of web-server-enumeration tools](tools-list#web-server-enumerating).
+
+There are a variety of tools to do this. `gobuster` is trendy for the moment.
+
+```commandline
+gobuster dir -w /usr/share/dirbuster/wordlists/directory-list-2.3-medium.txt -u http://<IP>:<PORT> -o gobuster_scan_result
+```
+
+### Getting help in gobuster
+
+* `gobuster help` - General help.
+* `gobuster help <mode>` - Outputs the help specific to that mode. For example `gobuster help dir` which will output the help about webserver scanning.
+
+### Other tools
 
 * gobuster
 * dirb
