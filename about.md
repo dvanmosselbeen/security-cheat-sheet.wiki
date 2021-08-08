@@ -10,7 +10,9 @@
 ```
 # About
 
-Feel free to work togheter on this Cheat Sheet.
+This documentation is made by the internet and for the internet.
+
+Feel free to work together on this Security Cheat Sheet.
 
 ## ASCII art
 
@@ -20,6 +22,7 @@ With the `ANSI Shadow` font and horizontal and vertical settings set to normal. 
 
 ## Sources
 
+- Miss & Mister Internet
 - https://github.com/mubix/post-exploitation
 - https://github.com/xapax/security
 - https://xapax.github.io/security/

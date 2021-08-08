@@ -6,6 +6,11 @@
     - [Scanning an FTP server](network-discovery#scanning-an-ftp-server)
     - [Scanning an Samba](network-discovery#scanning-an-samba-server)
     - [Scanning a Web server](network-discovery#scanning-a-web-server)
+- Exploiting
+  - Metasploit
+- [MITM (Man In The Middle) Attacks](mitm.md)
+  - ARP Spoofing
+  - TAP
 - [Post Exploitation on Linux](post-exploit-linux)
   - [Information Gathering](post-exploit-linux#information-gathering)
     - [Linux Commands](post-exploit-linux)
@@ -36,7 +41,8 @@
       - [Network](post-exploit-windows#network)
   - Covering Your Tracks
   - Escalating
-  - Maintaining Control
+  - [Maintaining Control](post-exploit-windows#maintaining-control)
+    - [Reverse Shell](post-exploit-windows#reverse-shell)
 - [Wi-Fi](wi-fi)
   - [WEP](wi-fi#wep)
   - [WPA & WPA](wi-fi#wpa--wpa2)
@@ -52,8 +58,12 @@
     - [Windows Passwords](brute-forcing#windows-passwords)
 - [Data Obfuscation](data-obfuscation)
 - [Reverse Shell](reverse-shell)
+- [Web Reverse Shell](web-reverse-shell)
 - [Tools List](tools-list) 
 - [Word Lists](word-lists)
   - [Word list files](word-lists#apps-which-contains-word-lists)
   - [Create Word lists](word-lists#tools-to-make-word-lists)
   - [Other Tools](word-listsd#other-tools)
+- Securing - ardening
+  - Web Serber
+  - SSH Server
