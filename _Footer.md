@@ -1,1 +1,1 @@
-All Rights Reserved © Except for the Machineries.
+Peace & Love You © All Rights Reserved on that 

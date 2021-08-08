@@ -1,12 +1,10 @@
 ```
-
- █████╗ ██████╗  ██████╗ ██╗   ██╗████████╗
-██╔══██╗██╔══██╗██╔═══██╗██║   ██║╚══██╔══╝
-███████║██████╔╝██║   ██║██║   ██║   ██║   
-██╔══██║██╔══██╗██║   ██║██║   ██║   ██║   
-██║  ██║██████╔╝╚██████╔╝╚██████╔╝   ██║   
-╚═╝  ╚═╝╚═════╝  ╚═════╝  ╚═════╝    ╚═╝   
-                                           
+    ___    __                __ 
+   /   |  / /_  ____  __  __/ /_
+  / /| | / __ \/ __ \/ / / / __/
+ / ___ |/ /_/ / /_/ / /_/ / /_  
+/_/  |_/_.___/\____/\__,_/\__/  
+                                                           
 ```
 # About
 
@@ -18,7 +16,7 @@ Feel free to work together on this Security Cheat Sheet.
 
 The ASCII art has been made with the web tool: https://manytools.org/hacker-tools/ascii-banner/
 
-With the `ANSI Shadow` font and horizontal and vertical settings set to normal. Everything in capital letters. However, that font does not seem to have lower case alphabet. So no stress.
+With the `slant` font and horizontal and vertical settings set to normal. Everything in capital letters. However, that font does not seem to have lower case alphabet. So no stress.
 
 ## Sources
 
