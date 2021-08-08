@@ -4,6 +4,8 @@ Information Gathering, Reconnaissance, or Recon. All the same things after all w
 
 Check out the different sub categories of Information Gathering.
 
+## Table of Contents
+
 - [Network discovery](network-discovery)
   - [Enumerating Network Hosts and Ports](network-discovery#enumerating-network-hosts--ports)
   - [Enumerating an FTP server](network-discovery#Enumerating-an-ftp-server)
