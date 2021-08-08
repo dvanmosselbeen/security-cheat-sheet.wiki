@@ -19,3 +19,7 @@
 # Cheat Sheet Wikeypaydia
 
 Making the Internetz Safe...
+
+**Free Tip Of The Day**: use the sidebar navigation on the right side. But maybe they have moved it to the left side by now?
+
+I'm reorganising my data, so this wiki will freak out will all the changes I will, or want to apply. 

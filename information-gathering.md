@@ -5,6 +5,7 @@ Information Gathering, Reconnaissance, or Recon. all the same things which means
 You have to gather information on each phase of your hacking. 
 
 - [Network Discovery](network-discovery)
-- Post Exploitation
-  - [Post Exploitation on Linux](post-exploit-linux)
-  - [Post Exploitation on Windows](post-exploit-windows)
+  - [Scanning Network Ports](network-discovery#network-ports)
+  - [Scanning an FTP server](network-discovery#scanning-an-ftp-server)
+  - [Scanning an Samba](network-discovery#scanning-an-samba-server)
+  - [Scanning a Web server](network-discovery#scanning-a-web-server)

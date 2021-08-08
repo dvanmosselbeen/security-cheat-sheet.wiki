@@ -1,5 +1,6 @@
 # Data Obfuscation
 
+Data obfuscation is a method to make in sort that the data isn't comprehensible. There can be various reasons to do so, as well as various methods to do so. But generally speaking, it is because you don't want that others are able to "understand" what's going on, or what has happened.
 
 ## open-ssl encryption
 

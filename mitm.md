@@ -21,6 +21,6 @@ arpspoof -i <interface> <router> <victim>
 
     arpspoof -i eth0 -t 10.0.2.1 10.2.5
 
-## TAP
+## Network Tapping (TAP)
 
-This consist at tapping with some hardware devvice on the network cable.
+This consist at tapping with some hardware device on the network cable.
