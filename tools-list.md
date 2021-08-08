@@ -28,6 +28,7 @@
 | gobuster | Directory/file & DNS busting tool written in Go |
 | dirb | URL bruteforcing tool |
 | dirbuster | Web server directory brute-forcer |
+| nikto | web server security scanner |
 
 ### SMB enumerating
 
@@ -45,3 +46,7 @@
 
 * Mimikatz
 * linpeas
+* fierce - Domain DNS scanner
+* wapiti - web application vulnerability scanner
+* nikto - web server security scanner
+

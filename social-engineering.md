@@ -8,4 +8,14 @@ Being well-informed will help, guide you, really.
 
 ## Phishing
 
+There are different types of phishing:
+
+* 
+
+### GoPhish
+
+GoPhish is a framework to launch phishing campaigns.
+
+Website: https://getgophish.com
+
 ...

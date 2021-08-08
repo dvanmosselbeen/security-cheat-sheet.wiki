@@ -4,7 +4,7 @@ Network discovery, enumeration, information gathering or whatever terms used to 
 
 Information gathering is the most important process before hacking. By knowing, you will have different options on how to proceed the further actions.
 
-## Network Ports
+## Enumerating Network hosts & Ports
 
 ### nmap
 
@@ -64,25 +64,25 @@ db_import /tmp/nmap_scan.xml
 
 ### netdiscover
 
-Not the best tool at all for network discovery. However, it uses the ARP protocol, so can be useful in some circumstances. The scan result is pretty fast. So here's a quick cheat sheet for it:
+`netdiscover` make use of the ARP protocol, so the scan result is very fast. Another very good point of `netdiscover` is that it is a live scan. If you let `netdiscover` running, and if new devices connect to the network, you get to see that. The scan result is pretty fast. So here's a quick cheat sheet for it:
 
-    netdiscover -i eth 0 -r 192.168.0.0/24
+    sudo netdiscover -i eth0 -r 192.168.0.0/24
 
 **IMPORTANT NOTE: `netdiscover` can not scan on a `tun0` (VPN) device!**
 
 See `netdiscover --help` for more information.
 
-## Scanning an FTP Server
+## Enumerating an FTP Server
 
 ...
 
-## Scanning an Samba Server
+## Enumerating an Samba Server
 
 ```commandline
 enum4linux -U -o <IP>
 ```
 
-## Scanning a Web Server
+## Enumerating a Web Server
 
 This consist of enumerating directories and files with a wordlist. To find out if some directories or files are present on a web server. [See also the list of web-server-enumeration tools](tools-list#web-server-enumerating).
 
@@ -96,6 +96,13 @@ gobuster dir -w /usr/share/dirbuster/wordlists/directory-list-2.3-medium.txt -u 
 
 * `gobuster help` - General help.
 * `gobuster help <mode>` - Outputs the help specific to that mode. For example `gobuster help dir` which will output the help about webserver scanning.
+
+### Nikto
+
+`Nikto` is a good tool to scan webservers, tt is very intrusive. According to the `Nikto` package description, it says: "Web server security scanner". And indeed, it can return you some interesting information about your web server.
+
+
+    nikto -host <IP>
 
 ### Other tools
 
