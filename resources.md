@@ -2,6 +2,8 @@
 
 Nice or interesting resources are listed here.
 
-* https://github.com/mubix
-* https://github.com/mubix/repos
-* https://www.thedutchhacker.com/
+- <https://pentestmonkey.net>
+- <https://github.com/swisskyrepo/PayloadsAllTheThings>
+- <https://github.com/mubix>
+- <https://github.com/mubix/repos>
+- <ttps://www.thedutchhacker.com>
