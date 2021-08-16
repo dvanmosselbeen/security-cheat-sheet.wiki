@@ -50,16 +50,24 @@
   - [Maintaining Control](post-exploit-linux#maintaining-control)
     - [Reverse Shell](post-exploit-linux#reverse-shell)
     - [Execute a Remote Script](post-exploit-linux#execute-a-remote-script)
-- [Post Exploitation on Windows](post-exploit-windows)
   - [Information Gathering](post-exploit-windows#information-gathering)
-    - [Windows Commands](post-exploit-windows.md#)
-      - [System](post-exploit-windows#system)
-      - [Network](post-exploit-windows#network)
-  - Covering Your Tracks
-  - Escalating
+    - [System](post-exploit-windows#system)
+    - [Network](post-exploit-windows#network)
+    - [User Accounts](#user-accounts)
+    - Obtain user's information
+    - Credentials
+    - Configs
+    - Finding Important Files
+    - Other Utilities
+  - [Covering Your Tracks](#covering-your-tracks)
+    - Avoiding history filesmys
+    - Deleting and Destroying
+  - [Escalating](#escalating)
   - [Maintaining Control](post-exploit-windows#maintaining-control)
     - [Reverse Shell](post-exploit-windows#reverse-shell)
-  - [Powershell Cheat Sheet](powershell-cheat-sheet.md)
+    - Execute a Remote Script
+  - [Powershell Cheat Sheet](powershell-cheat-sheet)
+  - [Resources](#resources)
 - [Not Sorted Yet](not-sorted-yet)
   - [Social Engineering](social-engineering)
     - [Getting to know](social-engineering#getting-to-know) 
