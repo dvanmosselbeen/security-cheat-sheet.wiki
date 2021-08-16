@@ -4,6 +4,7 @@
   - [Network discovery](network-discovery)
     - [Enumerating Network Hosts and Ports](network-discovery#enumerating-network-hosts--ports)
     - [Enumerating an FTP server](network-discovery#Enumerating-an-ftp-server)
+    - [Enumerating a NFS](network-discovery#Enumerating-a-nfs-server)
     - [Enumerating an Samba](network-discovery#Enumerating-an-samba-server)
     - [Enumerating a Web server](network-discovery#Enumerating-a-web-server)
 - [Exploiting](exploiting)
@@ -58,6 +59,7 @@
   - Escalating
   - [Maintaining Control](post-exploit-windows#maintaining-control)
     - [Reverse Shell](post-exploit-windows#reverse-shell)
+  - [Powershell Cheat Sheet](powershell-cheat-sheet.md)
 - [Not Sorted Yet](not-sorted-yet)
   - [Social Engineering](social-engineering)
     - [Getting to know](social-engineering#getting-to-know) 
