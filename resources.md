@@ -7,3 +7,4 @@ Nice or interesting resources are listed here.
 - <https://github.com/mubix>
 - <https://github.com/mubix/repos>
 - <ttps://www.thedutchhacker.com>
+- <https://book.hacktricks.xyz/about-the-author> - Malware warning...

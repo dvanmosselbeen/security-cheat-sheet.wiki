@@ -10,7 +10,7 @@ Being well-informed will help, guide you, really.
 
 There are different types of phishing:
 
-* 
+- 
 
 ### GoPhish
 

