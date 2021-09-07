@@ -20,6 +20,8 @@
 | hydra-gtk | very fast network logon cracker - GTK+ based GUI |
 | john | active password cracking tool |
 | johnny | GUI for John the Ripper |
+| wpscan | Black box WordPress vulnerability scanner |
+| [joomscan](https://wiki.owasp.org/index.php/Category:OWASP_Joomla_Vulnerability_Scanner_Project) | OWASP Joomla Vulnerability Scanner Project |
 
 ## Enumerating
 
@@ -31,6 +33,7 @@
 | zenmap-kbx | The Network Mapper Front End (GUI for `nmap`. the binary is called `zenmap`) |
 | nmapsi4 | graphical interface to nmap, the network scanner|
 | netdiscover | active/passive network address scanner using ARP requests |
+| fierce | Domain DNS scanner |
 
 ### Web server enumerating
 
@@ -40,6 +43,8 @@
 | dirb | URL bruteforcing tool |
 | dirbuster | Web server directory brute-forcer |
 | nikto | web server security scanner |
+| wpscan | Black box WordPress vulnerability scanner |
+| wapiti | web application vulnerability scanner |
 
 ### SMB enumerating
 
@@ -52,6 +57,7 @@
 | Application | Description |
 | --- | --- |
 | Nessus | Needs to be downloaded from their website|
+| pompem | Exploit and Vulnerability Finder |
 
 ## Windows
 
@@ -59,21 +65,27 @@
 
 Tools to analyse the system.
 
-- [Sysinternals](https://docs.microsoft.com/en-us/sysinternals/) - 
-- [Process Hacker](https://processhacker.sourceforge.io/) - A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.
-- [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) - 
+| Application | Description |
+| --- | --- |
+| [Sysinternals](https://docs.microsoft.com/en-us/sysinternals/) | A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. |
+| [Process Hacker](https://processhacker.sourceforge.io/) |  |
+| [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) |  |
+| [Windows-Exploit-Suggester](https://github.com/AonCyberLabs/Windows-Exploit-Suggester)  | This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins.This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins. |
+| [winPEAS](https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS) | Windows Privilege Escalation Awesome Scripts |
 
 ## NOT SORTED YET
 
-- Mimikatz - 
-- fierce - Domain DNS scanner
-- wapiti - web application vulnerability scanner
-- nikto - web server security scanner
-- [linPEAS](https://github.com/carlospolop/PEASS-ng/tree/master/linPEAS) - Linux Privilege Escalation Awesome Script
-- [winPEAS](https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS) - Windows Privilege Escalation Awesome Scripts
-- [pspy](https://github.com/DominicBreuker/pspy) - unprivileged Linux process snooping
-- [LinEnum](https://github.com/rebootuser/LinEnum) - Scripted Local Linux Enumeration & Privilege Escalation Checks
-- [LSE](https://github.com/diego-treitos/linux-smart-enumeration) - Linux enumeration tools for pentesting and CTFs
-- <https://github.com/PowerShellMafia/PowerSploit/blob/master/Privesc/PowerUp.ps1> - PowerUp aims to be a clearinghouse of common Windows privilege escalation vectors that rely on misconfigurations.
-- [Windows-Exploit-Suggester](https://github.com/AonCyberLabs/Windows-Exploit-Suggester) - This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins.This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins.
-- [shellgen](https://gitlab.com/vay3t/shellgen/-/tree/master) - reverse and webshell Python script that generated different shells. TOP!  
+| Application | Description |
+| --- | --- |
+| MimikatzMimikatz |  |
+| [linPEAS](https://github.com/carlospolop/PEASS-ng/tree/master/linPEAS) | Linux Privilege Escalation Awesome Script |
+| [pspy](https://github.com/DominicBreuker/pspy) | unprivileged Linux process snooping |
+| [LinEnum](https://github.com/rebootuser/LinEnum) | Scripted Local Linux Enumeration & Privilege Escalation Checks |
+| [LSE](https://github.com/diego-treitos/linux-smart-enumeration) | Linux enumeration tools for pentesting and CTFs |
+| [PowerUp.ps1](https://github.com/PowerShellMafia/PowerSploit/blob/master/Privesc/PowerUp.ps1) | PowerUp aims to be a clearinghouse of common Windows privilege escalation vectors that rely on misconfigurations. |
+| [shellgen](https://gitlab.com/vay3t/shellgen/-/tree/master) | Reverse and webshell Python script that generated different shells. TOP! NOTE: There are different version going around! |
+
+
+## Resources
+
+- <https://www.kali.org/tools/>

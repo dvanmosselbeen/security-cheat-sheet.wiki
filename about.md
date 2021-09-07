@@ -21,6 +21,6 @@ With the `slant` font and horizontal spacing set to wide and vertical settings s
 ## Sources
 
 - Miss & Mister Internet
-- https://github.com/mubix/post-exploitation
-- https://github.com/xapax/security
-- https://xapax.github.io/security/
+- <https://github.com/mubix/post-exploitation>
+- <https://github.com/xapax/security>
+- <https://xapax.github.io/security/>

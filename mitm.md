@@ -45,4 +45,8 @@ Example:
 
 ## Network Tapping (TAP)
 
-This consist at tapping with some hardware device on the network cable.
+This consist at tapping with some hardware device on a network.
+
+On the website <https://hak5.org> you can find for example a few TAP devices. For example the [Packet Squirrel](https://hak5.org/collections/sale/products/packet-squirrel).
+
+You can read more on the dedicated [Network tap Wikipedia](https://en.wikipedia.org/wiki/Network_tap) website.
