@@ -10,6 +10,7 @@
 - [Vulnerability Scanners](tools-list#vulnerability-scanners)
 - [Windows](#windows)
   - [System Analyse](#system-analyse)
+- [Note-making apps](#note-making-apps)
 - [NOT SORTED YET](#not-sorted-yet)
 
 ## Brute-Forcing
@@ -30,6 +31,7 @@
 | Application | Description |
 | --- | --- |
 | nmap | The Network Mapper |
+| [rustscan](https://github.com/RustScan/RustScan) | The Modern Port Scanner |
 | zenmap-kbx | The Network Mapper Front End (GUI for `nmap`. the binary is called `zenmap`) |
 | nmapsi4 | graphical interface to nmap, the network scanner|
 | netdiscover | active/passive network address scanner using ARP requests |
@@ -73,6 +75,14 @@ Tools to analyse the system.
 | [Windows-Exploit-Suggester](https://github.com/AonCyberLabs/Windows-Exploit-Suggester)  | This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins.This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins. |
 | [winPEAS](https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS) | Windows Privilege Escalation Awesome Scripts |
 
+## Note-making apps
+
+| Application | Description |
+| --- | --- |
+| CherryTree |  |
+| OneNote |  |
+| Joplin |  |
+
 ## NOT SORTED YET
 
 | Application | Description |
@@ -84,7 +94,7 @@ Tools to analyse the system.
 | [LSE](https://github.com/diego-treitos/linux-smart-enumeration) | Linux enumeration tools for pentesting and CTFs |
 | [PowerUp.ps1](https://github.com/PowerShellMafia/PowerSploit/blob/master/Privesc/PowerUp.ps1) | PowerUp aims to be a clearinghouse of common Windows privilege escalation vectors that rely on misconfigurations. |
 | [shellgen](https://gitlab.com/vay3t/shellgen/-/tree/master) | Reverse and webshell Python script that generated different shells. TOP! NOTE: There are different version going around! |
-
+| [pwncat](https://github.com/calebstewart/pwncat) | pwncat is a post-exploitation platform |
 
 ## Resources
 

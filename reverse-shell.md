@@ -271,7 +271,7 @@ For the sake of completeness: in a Windows CLI environment the same can be done 
 
 ## Change the terminal tty size
 
-With any of the above techniques, it's useful to be able to change your terminal tty size. This is something that your terminal will do automatically when using a regular shell; however, it must be done manually in a reverse or bind shell if you want to use something like a text editor which overwrites everything on the screen.
+With any of the above techniques, it's useful to be able to change your terminal `tty` size. This is something that your terminal will do automatically when using a regular shell; however, it must be done manually in a reverse or bind shell if you want to use something like a text editor which overwrites everything on the screen.
 
 First, open another terminal and run `stty -a`. This will give you a large stream of output. Note down the values for "rows" and columns:
 
